@@ -1,0 +1,7 @@
+{
+  "name": "Copy of EcoVend - AI Smart Recycling",
+  "description": "A cinematic smart recycling kiosk app featuring AI-powered material analysis, eco-rewards wallet, and a sustainable vending marketplace.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
